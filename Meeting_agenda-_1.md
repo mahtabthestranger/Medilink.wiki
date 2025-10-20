@@ -6,7 +6,4 @@ This page contains the **Meeting Agenda** document for the MDiLink project.
 
 ---
 
-## Agenda Overview
-- Discuss project progress
-- Review functional and non-functional requirements
-- Plan next steps and assignments
+
