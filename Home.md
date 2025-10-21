@@ -1,1 +1,1 @@
-Welcome to the Mdilink wiki!
+Welcome to the Medilink wiki!
