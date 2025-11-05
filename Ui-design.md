@@ -7,6 +7,6 @@
 
 
 
-<iframe src="https://github.com/mahtabthestranger/Medilink/raw/main/UI%20Design.pdf" width="100%" height="600px"></iframe>
+
 
 
