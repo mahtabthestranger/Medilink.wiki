@@ -1,3 +1,8 @@
+
+[Open Documentation Tool](https://github.com/mahtabthestranger/Medilink/blob/main/Documentation_Tool_Medilink%20(1).pdf)
+
+
+
 [Documentation Tool (PDF)](https://github.com/mahtabthestranger/Medilink/blob/main/Documentation_Tool_Medilink%20(1).pdf)
 
 
